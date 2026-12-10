@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these computations, cite the associated manuscript."
+title: "Anti-amyloid therapy is near its arithmetic ceiling"
+authors:
+  - family-names: Otuya
+    given-names: Benjamin Goodluck
+    orcid: "https://orcid.org/0009-0005-9583-6728"
+    email: otuyabenjamin2000@gmail.com
+year: 2026
+version: "1.0.0"
+license: MIT
+type: software
