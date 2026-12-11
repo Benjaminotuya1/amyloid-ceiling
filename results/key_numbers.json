@@ -1,0 +1,35 @@
+{
+  "n_slope": 1055,
+  "n_amyloid_pos": 448,
+  "cl_pos_mean": 77.5,
+  "slope_pos_mean": 0.68,
+  "slope_pos_sd": 0.96,
+  "reach_mean": 0.28,
+  "reach_median": 0.25,
+  "reach_iqr": [
+    0.13,
+    0.41
+  ],
+  "share_median": 0.33,
+  "pct_ge20": 56.0,
+  "pct_ge50": 32.8,
+  "pct_no_decline": 24.6,
+  "r2_model": 0.248,
+  "uniq": {
+    "amyloid": 11.0,
+    "ptau": 1.1,
+    "wmh": 0.2,
+    "shared": 12.5
+  },
+  "sd_2yr": 1.58,
+  "eff_S": 0.029,
+  "eff_O": 0.742,
+  "power_S_59": 0.04,
+  "power_O_59": 0.73,
+  "n80_O": 72,
+  "rho_end": -0.929,
+  "r2_dcl": 0.672,
+  "r2_end": 0.697,
+  "r2_both": 0.766,
+  "r2_quad": 0.892
+}
