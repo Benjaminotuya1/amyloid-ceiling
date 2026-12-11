@@ -103,9 +103,11 @@ f"Three recent papers map adjacent ground and are credited explicitly in the tex
 "(i) an absolute, patient-level formulation in points per year and months bought, (ii) a decomposition of individual "
 "decline against amyloid, p-tau and vascular burden in a real cohort, and (iii) a decision-theoretic justification for a "
 "trial that has not been run.",
-f"The topic sits within the journal's remit in two senses: it evaluates what a drug class can deliver rather than what a "
-"single agent can deliver, and its conclusions are directly relevant to maintenance dosing, treatment duration and the "
-"cost-effectiveness of a class that is being rolled out at scale in older patients.",
+f"The topic sits within the journal's remit in three senses: it evaluates what a drug class can deliver rather than what "
+"a single agent can deliver; its conclusions bear directly on maintenance dosing, treatment duration, eligibility and "
+"the cost-effectiveness of a class that is being rolled out at scale in older patients; and it is written for the "
+"prescriber's and the payer's question rather than the molecular biologist's — how much benefit a course buys, which "
+"patients have least to gain, and what a point of benefit should cost.",
 "Declarations: I am the sole author; the work received no funding and I have no competing interests; the manuscript is "
 "not under consideration elsewhere; ADNI data were used under the standard data-use agreement and all analysis code is "
 "deposited at https://github.com/Benjaminotuya1/amyloid-ceiling; AI-assisted tools were used for language editing and "
