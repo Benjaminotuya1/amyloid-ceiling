@@ -40,7 +40,8 @@ results/key_numbers.json  main results
 results/extras.json       the four robustness additions
 results/table1.json       cohort table values
 figures/                  Figures 1-4 as published (300 dpi PNG)
-manuscript/               final manuscript (docx and pdf)
+analysis/build_supplementary.py  Tables S1-S3 (jackknife, milestone timing, cost arithmetic)
+manuscript/               final manuscript and supplementary file (docx and pdf)
 ```
 
 ## Reproduce
@@ -52,6 +53,7 @@ python3 analysis/adni_upgrade.py     # needs ADNIMERGE2 rda files; see script he
 python3 analysis/table1.py
 python3 analysis/make_figures.py
 python3 analysis/extras.py
+python3 analysis/build_supplementary.py
 ```
 
 The trial-arm computations are deterministic. The only stochastic component is
