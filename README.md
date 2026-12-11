@@ -41,7 +41,9 @@ results/extras.json       the four robustness additions
 results/table1.json       cohort table values
 figures/                  Figures 1-4 as published (300 dpi PNG)
 analysis/build_supplementary.py  Tables S1-S3 (jackknife, milestone timing, cost arithmetic)
-manuscript/               final manuscript and supplementary file (docx and pdf)
+research_article/build_research_article.py  manuscript body, tables, figures and the 38-entry bibliography
+research_article/build_frontmatter.py      title page and cover letter
+manuscript/               final manuscript (19 pp, 38 references), supplementary file and Reference_Audit.csv
 ```
 
 ## Reproduce
@@ -68,7 +70,7 @@ established work by others and is cited, not claimed:
   TRAILBLAZER-ALZ 2. JAMA Neurol. 2025;82(12):1251-1256.
 - Cummings J, et al. Maximizing the benefit and managing the risk of
   anti-amyloid monoclonal antibody therapy. 2026.
-- Pang Y, et al. Longitudinal clinical outcomes after amyloid clearance in
+- Pang M, et al. Longitudinal clinical outcomes after amyloid clearance in
   aducanumab phase 3 studies. Alzheimers Dement. 2026.
 - Shcherbinin S, et al. Amyloid reduction, tau pathology and clinical
   outcomes. JAMA Neurol. 2022;79(10):1015-1024.
