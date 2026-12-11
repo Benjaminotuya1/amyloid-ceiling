@@ -152,18 +152,19 @@ def figure(fname, caption, width=16.0):
 para("What plaque removal can and cannot buy: an arithmetic ceiling for anti-amyloid therapy, "
      "measured at the level of the individual patient", size=15, bold=True, align="left", space_after=8)
 para("Benjamin Goodluck Otuya, MSc", size=11, bold=True, align="left", space_after=2)
-para("School of Bioengineering, Dalian University of Technology, Dalian, China", size=10, italic=True, align="left", space_after=2)
+para("Ahmadu Bello University, Zaria, Kaduna State, Nigeria", size=10, italic=True, align="left", space_after=2)
 para("ORCID 0009-0005-9583-6728  |  Correspondence: otuyabenjamin2000@gmail.com", size=9.5, align="left", space_after=10)
 
 para("Running title: The amyloid ceiling, quantified per patient", size=9.5, italic=True, align="left", space_after=2)
 para("Article type: Original Research Article  |  Keywords: Alzheimer's disease; amyloid; Centiloid; "
      "CDR-SB; donanemab; lecanemab; trial design; discontinuation", size=9.5, align="left", space_after=2)
-para("Word count (main text, excluding abstract, references, tables and figure legends): 5,388", size=9.5, align="left", space_after=2)
-para("Abstract 347 words; 4 figures; 5 tables; 38 references", size=9.5, align="left", space_after=10)
+para("Word count (main text, excluding abstract, references, tables and figure legends): 5,465", size=9.5, align="left", space_after=2)
+para("Abstract 384 words; 4 figures; 5 tables; 38 references", size=9.5, align="left", space_after=10)
 
 heading("Abstract", space_before=0)
 abstract = [
  ("Background", "Anti-amyloid monoclonal antibodies slow cognitive decline in early Alzheimer's disease by 27–35% relative to placebo. Whether that is a mechanistic limit, and how the limit is distributed across individual patients, has not been quantified."),
+ ("Objective", "To quantify, in CDR-SB points per year and months of decline postponed, the largest benefit that complete amyloid removal can deliver, how that benefit is distributed across individuals, and what it costs at US list prices."),
  ("Methods", "Three linked analyses: an arithmetic transfer model relating change in CDR-SB to amyloid removal measured in Centiloids (CL), anchored on three phase 3 programmes; ADNI participants (n = 1,055; 448 amyloid-positive, CL ≥ 25) with at least three CDR-SB assessments over 1.5 years and baseline amyloid PET, whose slopes were decomposed on Centiloid, cerebrospinal fluid p-tau and white-matter hyperintensity; and a 1,000-trial Monte Carlo simulation of a post-clearance discontinuation design with a weighted arm-level regression across seven phase 3 arms."),
  ("Results", "Complete removal of ~104 CL is worth at most 0.55 CDR-SB points per year, or 42.6%, 33.1% and 22.9% of natural declines of 1.29, 1.66 and 2.40 points per year, and 7.7, 6.0 and 4.1 months over 18 months. Amyloid-positive ADNI participants declined 0.68 (SD 0.96) points per year, but the amyloid-reachable rate was 0.28, a median 33% of their own decline; 24.6% had no decline to buy back and 32.8% could have half of it bought back. Among those declining faster than the ceiling, reaching CDR-SB 2.0 was postponed by a median 13.9 months (IQR 4.0–35.2) against 9.6 months untreated. Amyloid, p-tau and vascular burden explained 24.8% of slope variance, amyloid's unique share 11.0%. With a 24-month change SD of 1.58, a discontinuation trial has 62% power at 47 evaluable per arm if benefit requires continued engagement, 93% if the class effect is sustained and ~6% if plaque state carries it. Across arms, benefit tracked the burden left at the end of treatment (Spearman ρ = −0.93, R² = 0.70), and at US list prices a point of CDR-SB costs about $48,000–$58,000."),
  ("Conclusions", "The ceiling is arithmetic rather than technological, and it is lower for the median patient than for trial entrants. Because the competing mechanistic hypotheses predict effects two orders of magnitude apart, a two-year discontinuation trial of roughly 75 evaluable participants per arm can decide between them."),
@@ -174,15 +175,13 @@ for h, t in abstract:
     r = p.add_run(h + ": "); r.bold = True; r.font.size = Pt(10.5)
     r2 = p.add_run(cite_numbers(t)); r2.font.size = Pt(10.5)
 
-heading("Highlights")
+heading("Key Points")
 for h in [
- "Complete plaque removal is worth at most about 0.55 CDR-SB points per year",
- "That is 23–43% of natural decline, or 4–8 months over an 18-month trial",
- "The median amyloid-positive patient can reclaim only a third of his decline",
- "One amyloid-positive patient in four has no amyloid-reachable decline at all",
- "Benefit tracks residual plaque burden rather than the amount removed",
- "At US list prices, one CDR-SB point costs $48,000–$58,000, and more where less is buyable",
- "A two-year discontinuation trial can separate plaque state from drug engagement",
+ "Complete plaque removal is worth at most 0.55 CDR-SB points per year: 23–43% of natural decline, or 4–8 months over 18 months",
+ "The median amyloid-positive patient can reclaim only a third of his own decline; one in four has none to reclaim",
+ "Benefit tracks the plaque left behind rather than the amount removed, so a more potent antibody cannot exceed the ceiling",
+ "At US list prices one CDR-SB point costs $48,000–$58,000, and more where less is buyable",
+ "A two-year discontinuation trial of about 75 evaluable patients per arm can separate plaque state from drug engagement",
 ]:
     p = doc.add_paragraph(style="List Bullet")
     p.paragraph_format.space_after = Pt(2)
@@ -390,7 +389,7 @@ for t in disc4:
 
 heading("4.5 Implications", size=11, space_before=8)
 disc5 = [
-"For trial design, the implication is that the relevant enrichment variable is residual burden after induction, and that the primary analysis should be stratified by it rather than by baseline burden alone. For practice, the implication is calibration of expectation: 0.55 points per year is the ceiling, the observed 0.45–0.70 points over 18 months is close to it, and a patient whose baseline burden is 60 CL should be told that the buyable decline is smaller in proportion. For the field, the implication is that the next decade of amyloid-directed chemistry — trimeric antibodies, higher-affinity constructs, subcutaneous formulations — operates inside a band that is set by the stock, not by the molecule{{mintun2021,vandyck2023}}.",
+"For trial design, the implication is that the relevant enrichment variable is residual burden after induction, and that the primary analysis should be stratified by it rather than by baseline burden alone. For practice, the implication is calibration of expectation: 0.55 points per year is the ceiling, the observed 0.45–0.70 points over 18 months is close to it, and a patient whose baseline burden is 60 CL should be told that the buyable decline is smaller in proportion. For prescribers and payers the corollary is procedural: potency upgrades should not command a price premium, and eligibility should turn on residual burden rather than on the relative reduction printed on the label. For the field, the implication is that the next decade of amyloid-directed chemistry — trimeric antibodies, higher-affinity constructs, subcutaneous formulations — operates inside a band that is set by the stock, not by the molecule{{mintun2021,vandyck2023}}.",
 "None of this argues against treating. It argues against expecting a second, larger effect from the same mechanism, and it locates the remaining 57–77% of decline where it belongs: in tau, in vascular and inflammatory processes, and in the biology that amyloid sits upstream of rather than inside{{shrebaty2026,iturria2014,weickenmeier2019}}. The amyloid cascade remains the reason the trials exist and the reason there is a stock to remove{{hardy2002,selkoe2016}}; the arithmetic constrains the size of the benefit, not the legitimacy of the target.",
 "Expressed in money, the ceiling is expensive. At US list prices of about $26,500 per year for lecanemab{{vandyck2023}} and $32,000 for donanemab{{sims2023}}, a full 0.55 points per year costs roughly $48,000 or $58,000 per CDR-SB point gained; priced against the months actually bought (7.7, 6.0 and 4.1 over an 18-month course), that is about $5,200 to $9,700 per month of decline postponed for lecanemab and $6,200 to $11,700 for donanemab. These are list prices and exclude administration, amyloid PET and the MRI schedule that ARIA surveillance requires, so the true figures are higher; they are also gross, not net of the rebates that determine what insurers actually pay. No discounting, no quality-of-life weighting and no cost-effectiveness threshold is applied, and none should be inferred: this is a denominator, not a verdict. Nor could a threshold be imported: the $50,000 to $150,000 per quality-adjusted life-year benchmarks of US practice are denominated in QALYs, and a CDR-SB point is not one{{neumann2014}}. What it does establish is that the price of a point rises as the ceiling falls, so a payer who buys points rather than infusions ends up paying most for the patients with the least to gain — the ones section 3.2 identifies (Table S3).",
 ]
@@ -417,13 +416,16 @@ concl = [
 for t in concl:
     para(cite_numbers(t))
 
-heading("Declarations")
+heading("Statements and Declarations")
 decl = [
-("Competing interests", "The author declares no competing interests. No funder had any role in the design, analysis, interpretation or writing of this work."),
-("Funding", "This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors."),
-("Data availability", "ADNI data are available from the LONI Image and Data Archive to qualified investigators under the ADNI data-use agreement. Derived tables, the analysis code and figure-generation scripts that reproduce every number in this paper are available at https://github.com/Benjaminotuya1/amyloid-ceiling."),
-("Author contributions", "B.G.O. conceived the study, performed all analyses, wrote the manuscript and approved the final version."),
-("Ethics", "This is a secondary analysis of de-identified data from ADNI, which operates under institutional review board approval at each participating site; no additional ethics approval was required."),
+("Funding", "No funding was received for conducting this study. No funds, grants or other support were received from any organization, commercial or not-for-profit."),
+("Competing interests", "The author has no financial or non-financial interests that are directly or indirectly related to the work submitted for publication."),
+("Ethics approval", "This is a secondary analysis of de-identified data from ADNI, which operates under institutional review board approval at each participating site. No additional ethics approval was required."),
+("Consent to participate", "Not applicable; the study used de-identified secondary data and involved no human participants directly."),
+("Consent for publication", "Not applicable."),
+("Data availability", "ADNI data are available from the LONI Image and Data Archive to qualified investigators under the ADNI data-use agreement, and are not redistributed here. Derived aggregate tables are available at https://github.com/Benjaminotuya1/amyloid-ceiling."),
+("Code availability", "All analysis and figure-generation scripts that reproduce every reported number are archived at https://github.com/Benjaminotuya1/amyloid-ceiling under an MIT licence."),
+("Authors' contributions", "B.G.O. conceived the study, performed all analyses, wrote the manuscript and approved the final version."),
 ("Use of artificial intelligence", "AI-assisted tools were used for language editing and for drafting portions of the analysis code. The author reviewed all numerical output, verified every reported value against the deposited scripts, and takes full responsibility for the content."),
 ]
 for h, t in decl:
