@@ -43,7 +43,7 @@ figures/                  Figures 1-4 as published (300 dpi PNG)
 analysis/build_supplementary.py  Tables S1-S3 (jackknife, milestone timing, cost arithmetic)
 research_article/build_research_article.py  manuscript body, tables, figures and the 38-entry bibliography
 research_article/build_frontmatter.py      title page and cover letter
-manuscript/               final manuscript (19 pp, 38 references), supplementary file and Reference_Audit.csv
+manuscript/               final manuscript (20 pp, 38 references), supplementary file and Reference_Audit.csv
 ```
 
 ## Reproduce
