@@ -37,15 +37,15 @@ p(d, f"Journal: {JOURNAL}", size=10, italic=True)
 p(d, f"Article type: {TYPE}", size=10, italic=True, after=18)
 p(d, TITLE, size=15, bold=True, after=14)
 p(d, "Benjamin Goodluck Otuya, MSc", size=11, bold=True, after=2)
-p(d, "School of Bioengineering, Dalian University of Technology, Dalian, China", size=10, italic=True, after=2)
+p(d, "Ahmadu Bello University, Zaria, Kaduna State, Nigeria", size=10, italic=True, after=2)
 p(d, "ORCID: 0009-0005-9583-6728", size=10, after=2)
 p(d, "Corresponding author: Benjamin Goodluck Otuya, otuyabenjamin2000@gmail.com", size=10, after=16)
 p(d, "Running title: The amyloid ceiling, quantified per patient", size=10, italic=True, after=4)
 p(d, "Keywords: Alzheimer's disease; amyloid; Centiloid; CDR-SB; donanemab; lecanemab; trial design; "
      "treatment discontinuation; pharmacoeconomics", size=10, after=16)
 p(d, "Article metrics", size=11, bold=True, after=4)
-for line in ["Main text: 5,388 words (Introduction to Conclusion, excluding abstract, references, tables and legends)",
-             "Abstract: 347 words, structured (Background, Methods, Results, Conclusions)",
+for line in ["Main text: 5,465 words (Introduction to Conclusion, excluding abstract, references, tables and legends)",
+             "Abstract: 384 words, structured (Background, Objective, Methods, Results, Conclusions)",
              "Tables: 5 (Tables 1-5, all cited in order in the text)",
              "Figures: 4 (Figures 1-4, all cited in order in the text)",
              "References: 38, numbered in order of first citation",
@@ -59,7 +59,14 @@ for line in ["Design: secondary analysis of an observational cohort (ADNI) with 
              "(0.0050–0.0054, ceiling 0.52–0.56 points per year).",
              "Software: Python 3.11 (numpy, pandas, rdata, matplotlib)."]:
     p(d, line, size=10, after=3)
-d.save(os.path.join(PKG, "02_Title_Page.docx"))
+import time
+for _ in range(6):
+    try:
+        d.save(os.path.join(PKG, "02_Title_Page.docx")); break
+    except PermissionError:
+        time.sleep(5)
+else:
+    d.save(os.path.join(os.environ.get("TEMP", PKG), "02_Title_Page.docx")); print("title page written to TEMP (locked)")
 
 # ---------------------------------------------------------------- cover letter
 d = newdoc()
@@ -110,7 +117,13 @@ f"The topic sits within the journal's remit in two senses: it evaluates what a d
 for t in paras:
     p(d, t, size=10.5, align="just", after=8)
 p(d, "Benjamin Goodluck Otuya, MSc", size=10.5, bold=True, after=2)
-p(d, "School of Bioengineering, Dalian University of Technology", size=10, after=2)
+p(d, "Ahmadu Bello University, Zaria", size=10, after=2)
 p(d, "ORCID 0009-0005-9583-6728  |  otuyabenjamin2000@gmail.com", size=10, after=2)
-d.save(os.path.join(PKG, "01_Cover_Letter.docx"))
+for _ in range(6):
+    try:
+        d.save(os.path.join(PKG, "01_Cover_Letter.docx")); break
+    except PermissionError:
+        time.sleep(5)
+else:
+    d.save(os.path.join(os.environ.get("TEMP", PKG), "01_Cover_Letter.docx")); print("cover letter written to TEMP (locked)")
 print("title page and cover letter rebuilt")
