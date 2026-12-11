@@ -1,0 +1,48 @@
+{
+ "k_weighted_low": 0.00515,
+ "k_loo_low_min": 0.005014,
+ "k_loo_low_max": 0.005435,
+ "k_loo_low": [
+  0.005117,
+  0.005014,
+  0.005435,
+  0.00503
+ ],
+ "ceiling_low": 0.534,
+ "ceiling_low_lo": 0.52,
+ "ceiling_low_hi": 0.564,
+ "k_weighted_all": 0.003636,
+ "k_loo_all_min": 0.003237,
+ "k_loo_all_max": 0.004433,
+ "ceiling_all": 0.377,
+ "n_milestone": 199,
+ "n_above_ceiling": 76,
+ "n_at_or_below": 123,
+ "delay_median": 13.89,
+ "delay_iqr": [
+  3.97,
+  35.19
+ ],
+ "untreated_median": 9.59,
+ "untreated_iqr": [
+  5.25,
+  19.21
+ ],
+ "pct_never": 61.8,
+ "cost_per_point": {
+  "lecanemab": 48182.0,
+  "donanemab": 58182.0
+ },
+ "cost_per_month": {
+  "lecanemab": [
+   5162.0,
+   6625.0,
+   9695.0
+  ],
+  "donanemab": [
+   6234.0,
+   8000.0,
+   11707.0
+  ]
+ }
+}
